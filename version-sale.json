@@ -1,0 +1,8 @@
+{
+    "version":  "1.2.20",
+    "downloadUrl":  "https://github.com/satoshinakamura416-hash/controlnai-releases/releases/download/sale-v1.2.20/Control-NAI-Update-1.2.20.zip",
+    "sha256":  "b70722e51eccdcf9076a2f779713503dea9591fde1ad339181ec8894eb2edc4f",
+    "releasedAt":  "2026-11-29T15:10:14+09:00",
+    "notes":  "データを守るしくみを強化。NAIトークの設定手順書、代表者貼付、名札ごとの領収証、もう一度出勤、損益分岐点ほか",
+    "minVersion":  "1.2.17"
+}
