@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.21",
-    "downloadUrl":  "https://github.com/satoshinakamura416-hash/controlnai-releases/releases/download/sale-v1.2.21/Control-NAI-Update-1.2.21.zip",
-    "sha256":  "bfc3f0dfa6e0af628020bb5d43c66424448ebe1ce0f1d2ef21ffb292c0fbab28",
-    "releasedAt":  "2026-12-01T17:04:58+09:00",
-    "notes":  "振込名・宛名印刷と宛名CSV・伝票のフリガナとP番号・全角半角の検索・ANSER-API取込ほか",
+    "version":  "1.2.22",
+    "downloadUrl":  "https://github.com/satoshinakamura416-hash/controlnai-releases/releases/download/sale-v1.2.22/Control-NAI-Update-1.2.22.zip",
+    "sha256":  "6e2ed91d2f6b28be47c3d7075e9cd018023116a7f11fd903cb24b31e9d5e98ef",
+    "releasedAt":  "2026-12-08T23:49:13+09:00",
+    "notes":  "見積書に単価・数量が載るように／お届け日の列と並べ替え／入金担当者／明細行の追加は空欄／外注発注の商品を外す／FAX請求書",
     "minVersion":  "1.2.17"
 }
