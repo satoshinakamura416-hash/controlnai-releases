@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.22",
-    "downloadUrl":  "https://github.com/satoshinakamura416-hash/controlnai-releases/releases/download/sale-v1.2.22/Control-NAI-Update-1.2.22.zip",
-    "sha256":  "6e2ed91d2f6b28be47c3d7075e9cd018023116a7f11fd903cb24b31e9d5e98ef",
-    "releasedAt":  "2026-12-08T23:49:13+09:00",
-    "notes":  "見積書に単価・数量が載るように／お届け日の列と並べ替え／入金担当者／明細行の追加は空欄／外注発注の商品を外す／FAX請求書",
+    "version":  "1.2.23",
+    "downloadUrl":  "https://github.com/satoshinakamura416-hash/controlnai-releases/releases/download/sale-v1.2.23/Control-NAI-Update-1.2.23.zip",
+    "sha256":  "5bcf9e01107fcf6c5bebda0f514b1adce4be605831eb2ec4cf2baa12ca292169",
+    "releasedAt":  "2026-12-13T09:28:21+09:00",
+    "notes":  "札の連名を1列ずつ拡大縮小・領収証を分けて発行・Nレジのタップ反応・全角半角の自動そろえ ほか",
     "minVersion":  "1.2.17"
 }
